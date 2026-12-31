@@ -3,7 +3,7 @@ layout: page
 permalink: /list-100/
 title: List 100
 nav: true
-nav_order: 6
+nav_order: 7
 ---
 My bucket list of things I want to do in my life. Please let me know if you have any recommendation. \\
 Progress as of Dec 31, 2026: 4/34
