@@ -14,7 +14,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 ---
 
-Hi! I am Nikhil Narula, a software engineer at Wells Fargo (Bengaluru) working on an AI Platform. Previously, I earned my B. Tech in Computer Science & Engineering from IIT Madras. My B. Tech Thesis under [Prof. Nishad Kothari](https://cse.iitm.ac.in/innerfaculty.php?fname=Nishad+Kothari) was on perfect matchings in 3-regular (aka cubic) graphs.
+Hi! I am Nikhil Narula, a software engineer at Wells Fargo (Bengaluru) working on a GenAI Platform. Previously, I earned my B. Tech in Computer Science & Engineering from IIT Madras. My interest lie in AI, Combinatorics and Humanitites. My B. Tech Thesis under [Prof. Nishad Kothari](https://cse.iitm.ac.in/innerfaculty.php?fname=Nishad+Kothari) was on perfect matchings in 3-regular (aka cubic) graphs.
 
 Outside of work, I love reading books and run long distances. Check out my blogs on [medium](https://medium.com/@nikhilnarula05) (coming soon).
 

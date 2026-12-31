@@ -1,13 +1,12 @@
 ---
 layout: page
-permalink: /courses/
-title: Courses
+permalink: /teaching/
+title: Teaching
 nav: true
 nav_order: 6
 ---
 
-I have taken a variety of courses over the years, leaning towards more mathematical courses towards the end of my B. Tech. Some of my favourite courses over the years (listed in chronological order) include:
+I have been TA for the following courses during my B. Tech.
 
-- Structural Graph Theory
-- PRML
-- Information Theory
+- CS1111 Problem Solving in C
+- CS6240 Structural Graph Theory
