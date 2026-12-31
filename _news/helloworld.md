@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2025-07-27
+date: 2026-12-31
 inline: true
 related_posts: false
 ---
 
-Hello World!
+Bye 2026!
