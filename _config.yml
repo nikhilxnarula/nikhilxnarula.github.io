@@ -8,7 +8,7 @@ middle_name:
 last_name:
 email: nikhilnarula@alumni.iitm.ac.in
 description: # the ">" symbol means to ignore newlines until "footer_text:"
-footer_text: '<img src="https://hits.sh/nikhilxnarula.github.io.svg?label=visits" alt="visit count">'
+footer_text: '<span id="visits" style="color: inherit"></span><script>fetch("https://abacus.jasoncameron.dev/hit/nikhilxnarula-github-io/visits").then((r) => r.json()).then((d) => { if (d.value) document.getElementById("visits").textContent = `· Visits: ${d.value}`; });</script>'
 keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ☀️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
